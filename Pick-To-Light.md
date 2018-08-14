@@ -9,6 +9,8 @@ Normalmente se instalan displays situados en los racks de las estanterías que d
 
 Después de la extracción, el operario confirma la tarea pulsando un botón y el indicador se apaga. Toda la información se intercambia en tiempo real con el sistema de gestión del almacén WMS.
 
+![](https://user-images.githubusercontent.com/38957524/44099147-931443f2-9fa7-11e8-97c4-0cb12e93371e.gif)
+
 Tradicionalmente, las áreas de picking han ido asociadas a un vasto despliegue de medios humanos y materiales, y de tiempos innecesarios. Como resultado, el picking ha sido siempre una actividad muy costosa en la operación del almacén.
 
 Los objetivos de un sistema de picking óptimo son:
