@@ -19,7 +19,7 @@ El **WMS** o _Warehouse Management System_, es un software que mejora la  organi
 
 La implementación de sistemas integrales completos suministra muchos valores agregados al flujo de trabajo en el Cedis.
 
-Carton Flow
+### **Carton Flow**
 
 Dentro de las soluciones de almacenaje con los que puede contar un Cedis están los Racks formados por plataformas inclinadas de roldanas o rodillos que grantizan la óptima entrada y salida del material. La mercancía se introduce por un extremo y se desliza por gravedad, hasta el lado contrario que da al pasillo de salida. De esta forma permiten la perfecta rotación del producto, se evita interferencias en las tareas de reposición y recogida del material y aumenta la rapidez en la preparación de pedidos.
 
