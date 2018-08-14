@@ -1,3 +1,7 @@
+# Pick To Light
+
+***
+
 Los sistemas de surtido como el pick to light son ideales para optimizar el manejo de los productos de un almacén. Y lo que busca es reducir los errores de inventario, optimizar el trabajo de los operarios, incrementar el nivel de productividad.
 
 Las soluciones Pick-to-Light (o Pick-by-Light) se utilizan en sistemas donde son cruciales la velocidad del picking y una baja tasa de error.
