@@ -32,6 +32,7 @@ Ventajas
 * Disminución en el tiempo de preparación de pedidos.
 * Elevada capacidad de la instalación
 
+
 ![](https://user-images.githubusercontent.com/38957524/44095974-c258fb92-9f9f-11e8-801e-47fa4ea8f8ff.png)
 
 Para agilizar la recogida de material se incorporan dispositivos Pick to Light gestionados por un WMS. En esto es donde se centra el desarrollo de nuestro proyecto. La idea es implementar el sistema en una solución personalizada y configurada a las mejores practicas que complemente al WMS.
