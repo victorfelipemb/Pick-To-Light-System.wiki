@@ -1,4 +1,3 @@
-# WMS Carton Flow
 
 Todos los Centros de Distribución tarde o temprano necesitan de un control exhaustivo que les permita visualizar todas las operaciones y estar preparados para las eventualidades, crisis y oportunidades del propio mercado.
 
